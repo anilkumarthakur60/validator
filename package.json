@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "description": "Monorepo for @anil-labs/validator \u2014 an expressive, framework-agnostic, strictly-typed validation library for TypeScript.",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=20"
   },
@@ -33,20 +33,20 @@
     "size": "size-limit"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.31.1",
+    "@changesets/cli": "^3.2.0",
     "@eslint/js": "^10.0.1",
-    "@size-limit/esbuild": "^12.1.0",
-    "@size-limit/file": "^12.1.0",
-    "@size-limit/preset-small-lib": "^12.1.0",
-    "@types/node": "^26.6.3",
-    "eslint": "^10.11.0",
-    "eslint-config-prettier": "^10.1.8",
+    "@size-limit/esbuild": "^14.3.0",
+    "@size-limit/file": "^14.3.0",
+    "@size-limit/preset-small-lib": "^14.3.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.9",
-    "size-limit": "^12.1.0",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.3",
+    "size-limit": "^14.3.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.71.0"
+    "typescript-eslint": "^8.76.0"
   },
   "lint-staged": {
     "*.{ts,tsx,js,vue}": [

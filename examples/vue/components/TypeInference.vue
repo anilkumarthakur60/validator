@@ -144,12 +144,12 @@ function firstError(field: string): string {
       <CodeSnippet :code="code" label="Inferred type" />
       <template v-if="submitted">
         <template v-if="output">
-          <h4>✓ Passed  typed validated()</h4>
+          <h4>✓ Passed typed validated()</h4>
           <p class="hint">{{ summary }}</p>
           <JsonView :data="output" tone="ok" />
         </template>
         <template v-else>
-          <h4>✗ Failed  errors().messages()</h4>
+          <h4>✗ Failed errors().messages()</h4>
           <JsonView :data="errors" tone="error" />
         </template>
       </template>

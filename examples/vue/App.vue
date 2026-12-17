@@ -172,7 +172,7 @@ onBeforeUnmount(() => {
 
     <main class="content">
       <header class="content-head">
-        <span class="kicker">{{ active.index }}  Demo</span>
+        <span class="kicker">{{ active.index }} Demo</span>
         <h2>{{ active.title }}</h2>
         <p>{{ active.blurb }}</p>
       </header>
