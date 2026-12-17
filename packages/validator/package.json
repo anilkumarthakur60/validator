@@ -1,7 +1,7 @@
 {
   "name": "@anil-labs/validator",
   "version": "0.3.0",
-  "description": "An expressive, strictly-typed, framework-agnostic validation library for TypeScript — a Laravel-style dataset validator plus a chainable single-field rule builder.",
+  "description": "An expressive, strictly-typed, framework-agnostic validation library for TypeScript  a Laravel-style dataset validator plus a chainable single-field rule builder.",
   "keywords": [
     "validation",
     "validator",
@@ -65,10 +65,10 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
-    "@vitest/coverage-v8": "^4.1.10",
-    "publint": "^0.3.21",
+    "@vitest/coverage-v8": "^4.1.11",
+    "publint": "^0.3.24",
     "tsup": "^8.5.1",
     "typescript": "~6.0.3",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.11"
   }
 }
