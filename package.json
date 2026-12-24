@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "description": "Monorepo for @anil-labs/validator \u2014 an expressive, framework-agnostic, strictly-typed validation library for TypeScript.",
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=20"
   },

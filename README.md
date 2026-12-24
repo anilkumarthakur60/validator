@@ -61,7 +61,7 @@ rule('nope'); // "The value field must be a valid email address."
 
 ## Local development
 
-Prerequisites: **Node ≥ 20** and **pnpm 10** (`corepack enable`).
+Prerequisites: **Node ≥ 20** and **pnpm 12** (`npm i -g pnpm`).
 
 ```bash
 git clone https://github.com/anilkumarthakur60/validator.git
