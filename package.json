@@ -46,7 +46,7 @@
     "prettier": "^3.10.3",
     "size-limit": "^14.3.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   },
   "lint-staged": {
     "*.{ts,tsx,js,vue}": [
